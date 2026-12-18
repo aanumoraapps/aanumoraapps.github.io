@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="BhooMiti by MORA STUDIOS. Estimate land area, convert regional units and draw boundary maps in Hindi and English on Android.">
+<meta name="theme-color" content="#faf8ef">
+<title>BhooMiti · Land Measurement for Android | MORA STUDIOS</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#153e32;--rust:#aa472a;--line:#d4d9c9;--paper:#faf8ef}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,"Nirmala UI",sans-serif}
+.wrap{width:min(1160px,89%);margin:auto}
+a{color:inherit;text-underline-offset:5px}
+nav,footer,.row,.brand,.actions{display:flex;align-items:center}
+nav,footer{justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:24px;letter-spacing:-1px;font-weight:760;gap:12px;text-decoration:none}
+.row{gap:28px;font-size:15px;font-weight:550}
+.row a{text-decoration:none}.row a:hover,footer a:hover{color:var(--rust);text-decoration:underline}
+button{cursor:pointer;color:inherit;background:transparent;border:1px solid #9baea4;border-radius:50px;padding:8px 19px;font:inherit}
+button:hover{background:#e4e9d9}
+.hero{display:grid;grid-template-columns: .95fr 1.1fr;gap:5%;align-items:center;padding:clamp(40px,6vw,84px) 0}
+.kicker{font-size:12px;letter-spacing:2px;font-weight:750;color:var(--rust);display:flex;align-items:center;gap:10px}
+.kicker:before{content:"";width:27px;height:2px;background:currentColor}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(54px,6.1vw,88px)/1.01 Georgia,serif;letter-spacing:-.055em;margin:23px 0 21px}
+em{color:var(--rust)}
+p{color:#455e54}
+.copy p{max-width:465px;font-size:clamp(17px,1.4vw,20px)}
+.actions{gap:22px;flex-wrap:wrap;margin-top:30px}
+.cta{display:inline-flex;align-items:center;gap:11px;background:var(--ink);color:white;text-decoration:none;padding:15px 21px;border-radius:13px;font-size:16px;font-weight:650}
+.cta:hover{background:#23644d}
+.actions small{font-size:14px}
+.map{width:100%;height:auto;display:block;border-radius:32px}
+.features{border-top:1px solid var(--line);padding:47px 0 56px}
+h2{font:normal clamp(35px,3.5vw,52px)/1.12 Georgia,serif;letter-spacing:-.04em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin:32px 0}
+article svg{width:42px;height:42px;color:var(--rust);margin-bottom:8px}
+h3{font-size:21px;margin-bottom:5px;letter-spacing:-.025em}
+article p,aside{font-size:16px}
+aside{border-radius:15px;padding:20px 24px;background:#e7ecda}
+footer{border-top:1px solid var(--line);border-bottom:0;padding:25px 0 32px;font-size:14px;flex-wrap:wrap;gap:16px}
+html[lang=en] [lang=hi],html[lang=hi] [lang=en]{display:none}
+html[lang=hi] h1,html[lang=hi] h2{font-family:"Nirmala UI",system-ui,sans-serif;line-height:1.3;letter-spacing:0;font-weight:700}
+html[lang=hi] h1{font-size:clamp(40px,4.8vw,68px)}
+html[lang=hi] em{font-style:normal}
+@media(max-width:870px){.hero{grid-template-columns:1fr;gap:36px}.wrap{max-width:620px}.copy p{max-width:none}.grid{grid-template-columns:1fr;gap:26px}article{display:grid;grid-template-columns:48px auto;column-gap:14px}article svg{grid-row:span 2;margin-top:5px}.row a{display:none}nav{padding:16px 0}.brand{font-size:21px}.brand svg{width:38px;height:38px}.actions{gap:12px 18px;margin-top:24px}.map{border-radius:20px}.features{padding:34px 0}.cta{font-size:15px;padding:13px 16px}.actions small{font-size:13px}h1{font-size:clamp(43px,11vw,64px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="./"><svg width="45" height="45" viewBox="0 0 108 108" aria-hidden="true"><path fill="#A64E2C" d="M24,0H84C97.25,0 108,10.75 108,24V84C108,97.25 97.25,108 84,108H24C10.75,108 0,97.25 0,84V24C0,10.75 10.75,0 24,0Z" /><path fill="#F4DDA9" d="M20,31L43,23L67,31L88,25V76L66,84L43,76L20,84Z" /><path fill="#FFF4C7" d="M20,31L43,23V76L20,84Z" /><path fill="#92C9A4" d="M67,31L88,25V76L66,84Z" /><path fill="#D8F0C8" d="M43,23L67,31L66,84L43,76Z" /><path fill="none" stroke="#173B2D" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" d="M20,31L43,23L67,31L88,25V76L66,84L43,76L20,84ZM43,23V76M67,31L66,84M20,57L43,50L66,58L88,51" /><path fill="#FFF8DD" d="M27,17H79C83.42,17 87,20.58 87,25V33H27Z" /><path fill="none" stroke="#173B2D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" d="M27,17H79C83.42,17 87,20.58 87,25V33H27ZM38,17V26M50,17V23M62,17V26M74,17V23" /><path fill="none" stroke="#173B2D" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" d="M35,67L49,51L65,56L77,42" /><path fill="#173B2D" d="M38,67A3.5,3.5 0,1 1,31 67A3.5,3.5 0,1 1,38 67ZM52.5,51A3.5,3.5 0,1 1,45.5 51A3.5,3.5 0,1 1,52.5 51ZM68.5,56A3.5,3.5 0,1 1,61.5 56A3.5,3.5 0,1 1,68.5 56ZM80.5,42A3.5,3.5 0,1 1,73.5 42A3.5,3.5 0,1 1,80.5 42Z" /></svg>BhooMiti</a>
+<div class="row"><a href="#tools"><span lang="en">Features</span><span lang="hi">सुविधाएँ</span></a><a href="/bhoomiti-privacy-policy/"><span lang="en">Privacy policy</span><span lang="hi">गोपनीयता नीति</span></a>
+<button id="language" type="button"><span lang="hi">English</span><span lang="en">हिंदी</span></button></div></nav>
+<main>
+<section class="hero">
+<div class="copy">
+<div class="kicker">MORA STUDIOS</div>
+<h1><span lang="en">Your land,<br><em>in local units.</em></span><span lang="hi">अपनी ज़मीन,<br><em>अपनी इकाइयाँ।</em></span></h1>
+<p lang="en">Enter the lengths of your plot to estimate its area in dismil, katha, dhur and bigha. Set your local scale once and use it offline.</p>
+<p lang="hi">अपने प्लॉट की भुजाओं की लंबाई भरें और डिसमिल, कट्ठा, धूर और बीघा में क्षेत्रफल का अनुमान पाएँ। एक बार अपने इलाके का पैमाना तय करें और ऑफलाइन भी मापें।</p>
+<div class="actions"><a class="cta" href="https://play.google.com/store/apps/details?id=com.mora.bhoomiti"><svg width="20" height="23" viewBox="0 0 20 23" aria-hidden="true"><path fill="#8ddae6" d="M0 1L11 12 0 22Z"/><path fill="#95d895" d="M1 0L15 8 11 12Z"/><path fill="#fac36e" d="M15 8L20 11.5 15 15 11 12Z"/><path fill="#ff8a71" d="M1 23L11 12 15 15Z"/></svg><span lang="en">Get it on Google Play</span><span lang="hi">Google Play से डाउनलोड करें</span></a><small>Android · हिंदी / English</small></div>
+</div><svg class="map" viewBox="0 0 600 526" role="img" aria-labelledby="plotTitle" xmlns="http://www.w3.org/2000/svg">
+<title id="plotTitle">66 ft × 66 ft = 10 dismil</title>
+<defs>
+<pattern id="crop" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><path d="M1 0V13" stroke="#466739" opacity=".28" stroke-width="3"/></pattern>
+<pattern id="gold" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-60)"><path d="M1 0V10" stroke="#fff9c9" opacity=".42" stroke-width="3"/></pattern>
+<g id="tree"><ellipse cy="6" cx="6" rx="14" ry="8" fill="#254329" opacity=".22"/><circle r="12" fill="#305e38"/><circle cx="-3" cy="-4" r="9" fill="#61894a"/><circle cx="-5" cy="-7" r="5" fill="#86a75d"/></g>
+<g id="house"><path d="M0 5L30 -10 52 2 22 18V28L0 16Z" fill="#fff1c5"/><path d="M22 18L52 2V12L22 28" fill="#ac7749"/><path d="M-3 6L9 -7 40 -22 55 3 22 20Z" fill="#b34d2c"/><path d="M-3 6L9 -7 40 -22 28 -9Z" fill="#e38e54"/></g>
+<g id="corner"><circle r="8" fill="#fffbe5" stroke="#153e32" stroke-width="4"/></g>
+</defs>
+<path fill="#c1d38f" d="M0 0H600V526H0Z"/>
+<path fill="#85a867" d="M0 0H240L0 130ZM0 212L245 365 0 501Z"/>
+<path fill="url(#crop)" d="M0 0H240L0 130ZM0 212L245 365 0 501Z"/>
+<path fill="#e3b958" d="M0 130L239 0H403L0 218ZM446 278L600 190V406Z"/>
+<path fill="url(#gold)" d="M0 130L239 0H403L0 218ZM446 278L600 190V406Z"/>
+<path fill="#91b870" d="M450 0H600V194L525 227 379 135Z"/>
+<path fill="url(#crop)" d="M450 0H600V194L525 227 379 135Z"/>
+<path fill="#719c55" d="M0 520L462 270 600 373V526Z"/>
+<path fill="url(#gold)" d="M0 520L462 270 600 373V526Z"/>
+<path fill="#c9ab68" d="M217 526L493 384 600 443V526Z"/>
+<path fill="none" stroke="#f4e3ae" stroke-width="6" d="M-5 132L244 -5M-5 211L400 -5M-5 491L602 171M189 -5L607 260M-4 248L455 533M211 530L600 326"/>
+<path fill="none" stroke="#8cbdba" stroke-width="65" d="M520 -12C460 105 640 188 525 300S440 453 602 536"/>
+<path fill="none" stroke="#c1e2c7" stroke-width="3" d="M506 -12C446 105 626 188 511 300S426 453 588 536M535 -12C475 105 655 188 540 300S455 453 617 536"/>
+<path fill="none" stroke="#d9b785" stroke-width="26" d="M-5 310Q132 400 167 397T614 149"/>
+<path fill="none" stroke="#fff0cc" stroke-width="20" d="M-5 310Q132 400 167 397T614 149"/>
+<path fill="none" stroke="#8d6943" stroke-width="25" d="M506 216L580 171"/>
+<path fill="none" stroke="#e3c297" stroke-width="17" d="M506 216L580 171"/>
+<use href="#house" x="77" y="168"/><use href="#house" x="124" y="137"/><use href="#house" x="406" y="67"/>
+<use href="#tree" transform="translate(57 160) scale(0.74)"/><use href="#tree" transform="translate(72 146) scale(1.05)"/><use href="#tree" transform="translate(88 137) scale(1.35)"/><use href="#tree" transform="translate(120 116) scale(0.82)"/><use href="#tree" transform="translate(150 110) scale(1)"/><use href="#tree" transform="translate(176 100) scale(0.74)"/><use href="#tree" transform="translate(103 194) scale(1.05)"/><use href="#tree" transform="translate(62 190) scale(1.35)"/><use href="#tree" transform="translate(39 205) scale(0.82)"/><use href="#tree" transform="translate(27 216) scale(1)"/><use href="#tree" transform="translate(381 66) scale(0.74)"/><use href="#tree" transform="translate(392 82) scale(1.05)"/><use href="#tree" transform="translate(448 93) scale(1.35)"/><use href="#tree" transform="translate(465 85) scale(0.82)"/><use href="#tree" transform="translate(470 65) scale(1)"/><use href="#tree" transform="translate(465 46) scale(0.74)"/><use href="#tree" transform="translate(491 202) scale(1.05)"/><use href="#tree" transform="translate(502 183) scale(1.35)"/><use href="#tree" transform="translate(513 164) scale(0.82)"/><use href="#tree" transform="translate(516 138) scale(1)"/><use href="#tree" transform="translate(57 380) scale(0.74)"/><use href="#tree" transform="translate(86 400) scale(1.05)"/><use href="#tree" transform="translate(72 394) scale(1.35)"/><use href="#tree" transform="translate(106 413) scale(0.82)"/><use href="#tree" transform="translate(133 428) scale(1)"/><use href="#tree" transform="translate(394 363) scale(0.74)"/><use href="#tree" transform="translate(408 375) scale(1.05)"/><use href="#tree" transform="translate(382 385) scale(1.35)"/><use href="#tree" transform="translate(404 405) scale(0.82)"/><use href="#tree" transform="translate(361 394) scale(1)"/><use href="#tree" transform="translate(316 419) scale(0.74)"/><use href="#tree" transform="translate(329 438) scale(1.05)"/><use href="#tree" transform="translate(444 510) scale(1.35)"/><use href="#tree" transform="translate(557 332) scale(0.82)"/><use href="#tree" transform="translate(575 312) scale(1)"/><use href="#tree" transform="translate(578 349) scale(0.74)"/><use href="#tree" transform="translate(224 47) scale(1.05)"/>
+<path d="M78 251L299 129 490 240 269 362Z" fill="#556d39" opacity=".25" transform="translate(0 8)"/>
+<path d="M78 251L299 129 490 240 269 362Z" fill="#e6efab" stroke="#f9ffe0" stroke-width="10" stroke-linejoin="round"/>
+<path d="M78 251L299 129 490 240 269 362Z" fill="url(#crop)" stroke="#153e32" stroke-width="4"/>
+<path d="M98 251L299 140 470 240 269 351Z" fill="none" stroke="#456733" stroke-width="2" stroke-dasharray="5 6"/>
+<use href="#corner" x="78" y="251"/><use href="#corner" x="299" y="129"/><use href="#corner" x="490" y="240"/><use href="#corner" x="269" y="362"/>
+<g font-size="17" font-weight="700" fill="#153e32" text-anchor="middle">
+<g transform="translate(180 172) rotate(-28)"><rect x="-36" y="-15" width="72" height="30" rx="10" fill="#fffdf2"/><text y="6">66 ft</text></g><g transform="translate(405 167) rotate(30)"><rect x="-36" y="-15" width="72" height="30" rx="10" fill="#fffdf2"/><text y="6">66 ft</text></g><g transform="translate(163 326) rotate(30)"><rect x="-36" y="-15" width="72" height="30" rx="10" fill="#fffdf2"/><text y="6">66 ft</text></g><g transform="translate(391 318) rotate(-28)"><rect x="-36" y="-15" width="72" height="30" rx="10" fill="#fffdf2"/><text y="6">66 ft</text></g>
+<ellipse cx="285" cy="238" rx="20" ry="6" fill="#48602b" opacity=".3"/>
+<path fill="#bc4b28" stroke="#fff4cb" stroke-width="4" d="M285 238Q251 205 251 184A34 34 0 1 1 319 184Q319 205 285 238Z"/><circle cx="285" cy="183" r="12" fill="#fff7dc"/>
+<rect x="210" y="249" width="150" height="46" rx="23" fill="#153e32"/>
+<text x="285" y="280" fill="white" font-size="23" lang="en">10 dismil</text><text x="285" y="280" fill="white" font-size="23" lang="hi">10 डिसमिल</text>
+<circle cx="54" cy="54" r="33" fill="#fefbef"/><text x="54" y="48" font-size="15">N</text><path d="M54 51L65 73 54 68 43 73Z"/>
+</g>
+<rect x="24" y="448" width="249" height="54" rx="15" fill="#fffcf2"/>
+<g transform="translate(42 464)" stroke="#aa472a" fill="none" stroke-width="2.8"><rect width="22" height="22" rx="2"/><path d="M6 0V6M12 0V4M17 0V6"/></g>
+<g font-size="19" font-weight="650" fill="#153e32"><text x="79" y="482" lang="en">Example · 4,356 ft²</text><text x="79" y="482" lang="hi">उदाहरण · 4,356 वर्ग फुट</text></g>
+</svg></section><section id="tools" class="features">
+<h2><span lang="en">From field notes to a plot report</span><span lang="hi">माप से लेकर प्लॉट रिपोर्ट तक</span></h2>
+<div class="grid"><article><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 11 22 3l14 8-1 20-18 6L4 29ZM4 11l13 9 19-9M17 20v17M22 3v11" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg><h3><span lang="en">Measure a plot</span><span lang="hi">ज़मीन मापें</span></h3><p><span lang="en">Choose a square, rectangle or triangle. For an irregular four-sided plot, add a diagonal for a more precise calculation.</span><span lang="hi">वर्ग, आयत या त्रिभुज चुनें। अनियमित चार भुजाओं वाले प्लॉट की अधिक सटीक गणना के लिए एक विकर्ण भी मापें।</span></p></article>
+<article><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 11H36L28 3M36 29H4L12 37M9 11v6M18 11v4M27 11v6M13 29v-6M22 29v-4M31 29v-6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg><h3><span lang="en">Use your local scale</span><span lang="hi">स्थानीय इकाई चुनें</span></h3><p><span lang="en">Enter the area of one dhur or katha in your region. Convert between local units, square feet and acres.</span><span lang="hi">अपने इलाके के एक धूर या कट्ठे का क्षेत्रफल भरें। स्थानीय इकाइयों, वर्ग फुट और एकड़ में माप बदलें।</span></p></article>
+<article><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 5h19l9 9v22H6ZM24 5v11h10M12 26l6-6 10 4-4 7H12Z" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg><h3><span lang="en">Record boundaries</span><span lang="hi">चौहद्दी दर्ज करें</span></h3><p><span lang="en">Mark the neighbours on each side, draw a sketch and save a PDF to share when you choose.</span><span lang="hi">चारों दिशाओं में सटे प्लॉट दर्ज करें, नक्शा बनाएँ और ज़रूरत पर साझा करने के लिए PDF सहेजें।</span></p></article></div>
+<aside><span lang="en"><strong>About the example</strong> · A square with 66 ft sides covers exactly 4,356 square feet, or 10 dismil. For a general plot, four side lengths alone give only an estimate. Consult a surveyor for official boundaries.</span><span lang="hi"><strong>उदाहरण समझें</strong> · 66 फुट भुजा वाले वर्ग का क्षेत्रफल 4,356 वर्ग फुट यानी 10 डिसमिल होता है। अनियमित प्लॉट की केवल चार भुजाओं से क्षेत्रफल का अनुमान मिलता है। आधिकारिक सीमांकन के लिए अमीन से संपर्क करें।</span></aside>
+</section>
+</main>
+<footer><strong>© MORA STUDIOS</strong><a href="/bhoomiti-privacy-policy/"><span lang="en">Privacy policy</span><span lang="hi">गोपनीयता नीति</span></a><a href="https://play.google.com/store/apps/details?id=com.mora.bhoomiti">Google Play ↗</a></footer>
+</div>
+<script>
+const page = document.documentElement;
+if (navigator.language.startsWith("hi")) page.lang = "hi";
+document.getElementById("language").addEventListener("click", () => {
+  page.lang = page.lang === "hi" ? "en" : "hi";
+});
+</script>
+</body>
+</html>
