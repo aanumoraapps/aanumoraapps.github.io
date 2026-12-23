@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#faf8ef">
+<meta name="description" content="Open a shared location on BhooMiti for Android. भूमिती में शेयर की गई जगह खोलें।">
+<title>BhooMiti · शेयर की गई जगह</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 18px 26px;max-width:508px;background:#faf8ef;color:#153e32;font:16px/1.55 system-ui,'Nirmala UI',sans-serif}
+html:lang(hi) [lang=en],html:lang(en) [lang=hi],[hidden]{display:none!important}
+header,.brand,.action,#copy{display:flex;align-items:center;justify-content:center;gap:10px}
+header{justify-content:space-between;padding:23px 0}
+.brand{font-weight:770;font-size:23px;letter-spacing:-.6px;text-decoration:none}
+a,button{color:inherit;font:inherit;cursor:pointer;text-underline-offset:4px}
+button{background:none;border:none;font-weight:650;padding:9px 14px;min-height:44px}
+#language{border:1px solid #b6c6b7;border-radius:26px;font-size:14px}
+main{background:white;border:1px solid #d8dfd2;border-radius:24px;overflow:hidden;text-align:center;box-shadow:0 12px 32px #384c2910}
+.art{display:block;width:100%;max-height:164px;background:#e6efda}
+section{padding:22px clamp(16px,5vw,28px) 24px}
+h1{margin:0 0 8px;font-size:25px;line-height:1.35}
+p{margin:10px 0;color:#486459}
+#coords{font:600 clamp(15px,4vw,18px)/1.5 ui-monospace,monospace;user-select:all;color:#934322}
+.action{border-radius:14px;background:#155643;color:white;text-decoration:none;font-weight:700;padding:14px 10px;margin-top:20px;min-height:54px}
+.action:hover{background:#0b4433}
+#copy{margin:6px auto;color:#155643}
+#copy:hover{text-decoration:underline}
+#help{padding-top:15px;border-top:1px solid #e0e7dc;margin:8px 0 0;font-size:14px}
+footer{text-align:center;padding:20px 4px 0;font-size:15px}
+footer a{font-weight:650}
+small{display:block;font-size:13px;color:#536e61;margin-top:8px}
+:focus-visible{outline:3px solid #be582f;outline-offset:3px}
+@media(max-height:680px){header{padding:12px 0}.art{max-height:110px}section{padding-block:15px}.action{margin-top:12px}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="/"><svg width="45" height="45" viewBox="0 0 108 108" aria-hidden="true"><path fill="#A64E2C" d="M24,0H84C97.25,0 108,10.75 108,24V84C108,97.25 97.25,108 84,108H24C10.75,108 0,97.25 0,84V24C0,10.75 10.75,0 24,0Z" /><path fill="#F4DDA9" d="M20,31L43,23L67,31L88,25V76L66,84L43,76L20,84Z" /><path fill="#FFF4C7" d="M20,31L43,23V76L20,84Z" /><path fill="#92C9A4" d="M67,31L88,25V76L66,84Z" /><path fill="#D8F0C8" d="M43,23L67,31L66,84L43,76Z" /><path fill="none" stroke="#173B2D" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" d="M20,31L43,23L67,31L88,25V76L66,84L43,76L20,84ZM43,23V76M67,31L66,84M20,57L43,50L66,58L88,51" /><path fill="#FFF8DD" d="M27,17H79C83.42,17 87,20.58 87,25V33H27Z" /><path fill="none" stroke="#173B2D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" d="M27,17H79C83.42,17 87,20.58 87,25V33H27ZM38,17V26M50,17V23M62,17V26M74,17V23" /><path fill="none" stroke="#173B2D" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" d="M35,67L49,51L65,56L77,42" /><path fill="#173B2D" d="M38,67A3.5,3.5 0,1 1,31 67A3.5,3.5 0,1 1,38 67ZM52.5,51A3.5,3.5 0,1 1,45.5 51A3.5,3.5 0,1 1,52.5 51ZM68.5,56A3.5,3.5 0,1 1,61.5 56A3.5,3.5 0,1 1,68.5 56ZM80.5,42A3.5,3.5 0,1 1,73.5 42A3.5,3.5 0,1 1,80.5 42Z" /></svg>BhooMiti</a>
+<button id="language"><span lang="hi">English</span><span lang="en">हिंदी</span></button></header>
+<main>
+<svg class="art" viewBox="0 0 480 164" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><pattern id="crop" patternUnits="userSpaceOnUse" width="10" height="10" patternTransform="rotate(-23)"><path d="M0 0V10" stroke="#729c6d" stroke-width="4" opacity=".25"/></pattern></defs>
+<path fill="#bad6ab" d="M0 0h159l17 49-176 72zM351 0h129v78l-96 36z"/>
+<path fill="url(#crop)" d="M0 0h159l17 49-176 72zM351 0h129v78l-96 36z"/>
+<path fill="#f4dba3" d="M0 121l103-42 38 85H0zM351 0l33 114-80 29-38-121z"/>
+<path fill="#a3c998" d="M176 49l90-27 38 121-94 21z"/>
+<path fill="none" stroke="white" stroke-width="5" d="M103 79l38 87M159 0l51 164M261 0l52 169M351 0l55 168M209 177l289-103"/>
+<path fill="none" stroke="#fffcf1" stroke-width="15" d="M-10 125L176 49 346-5"/>
+<path fill="none" stroke="#8fc9c6" stroke-width="17" d="M-4 7Q103 7 99 87T174 179"/>
+<ellipse cx="240" cy="120" rx="23" ry="7" fill="#174b3744"/>
+<path fill="#b54625" stroke="white" stroke-width="5" d="M240 121C230 109 203 81 203 60a37 37 0 0 1 74 0c0 21-27 49-37 61Z"/>
+<circle cx="240" cy="60" r="14" fill="#fffdf7"/>
+</svg>
+<section>
+<h1><span lang="hi">शेयर की गई जगह</span><span lang="en">Shared location</span></h1>
+<div id="valid" hidden>
+<div id="coords" dir="ltr"></div>
+<a id="open" class="action"><span lang="hi">भूमिती में खोलें</span><span lang="en">Open in BhooMiti</span>
+<svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+<button id="copy"><svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg><span lang="hi">निर्देशांक कॉपी करें</span><span lang="en">Copy coordinates</span></button>
+<div role="status" id="status"></div>
+<p id="help"><span lang="hi">ऐप नहीं खुला? निर्देशांक कॉपी करें और भूमिती में सैटेलाइट मैप → खोजें में पेस्ट करें।</span><span lang="en">If the app doesn’t open, copy the coordinates and paste them in BhooMiti under Satellite Map → Search.</span></p>
+</div>
+<p id="missing"><span lang="hi">इस लिंक में सही निर्देशांक नहीं मिले। पूरा लिंक खोलें या भेजने वाले से जगह दोबारा शेयर करने को कहें।</span><span lang="en">This link has no valid coordinates. Open the complete link or ask the sender to share the location again.</span></p>
+</section>
+</main>
+<footer><a href="https://play.google.com/store/apps/details?id=com.mora.bhoomiti" id="install"><span lang="hi">Google Play से भूमिती इंस्टॉल या अपडेट करें</span><span lang="en">Install or update BhooMiti on Google Play</span></a>
+<small><span lang="hi">इंस्टॉल करने के बाद इसी लिंक को फिर खोलें।</span><span lang="en">After installing, open this link again.</span></small></footer>
+<script>
+const el = id => document.getElementById(id)
+function language(hi) {
+  document.documentElement.lang = hi ? 'hi' : 'en'
+  document.title = 'BhooMiti · ' + (hi ? 'शेयर की गई जगह' : 'Shared location')
+  el('status').textContent = ''
+}
+el('language').onclick = () => language(document.documentElement.lang !== 'hi')
+language(!navigator.language || /^(hi|en-IN|bho)/i.test(navigator.language))
+function render() {
+  const match = /^#(-?\d{1,2}(?:\.\d{1,8})?)_(-?\d{1,3}(?:\.\d{1,8})?)$/.exec(location.hash)
+  const ok = !!match && Math.abs(+match[1]) <= 85.0511287798066 && Math.abs(+match[2]) <= 180
+  el('valid').hidden = !ok
+  el('missing').hidden = ok
+  el('status').textContent = ''
+  el('coords').textContent = ''
+  el('open').removeAttribute('href')
+  if (!ok) return
+  const pair = match[1] + ',' + match[2]
+  el('coords').textContent = match[1] + ', ' + match[2]
+  el('open').href = /Android/i.test(navigator.userAgent)
+    ? 'intent://map?q=' + pair + '#Intent;scheme=bhoomiti;package=com.mora.bhoomiti;S.browser_fallback_url=' + encodeURIComponent(el('install').href) + ';end'
+    : 'bhoomiti://map?q=' + pair
+}
+el('copy').onclick = async () => {
+  const hi = document.documentElement.lang === 'hi'
+  try {
+    await navigator.clipboard.writeText(el('coords').textContent)
+    el('status').textContent = hi ? 'निर्देशांक कॉपी हो गए' : 'Coordinates copied'
+  } catch {
+    el('status').textContent = hi ? 'ऊपर के निर्देशांक को दबाकर कॉपी करें।' : 'Select the coordinates above to copy them.'
+  }
+}
+window.addEventListener('hashchange', render)
+render()
+</script>
+</body>
+</html>
